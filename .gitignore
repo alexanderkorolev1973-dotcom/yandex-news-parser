@@ -1,0 +1,14 @@
+# Виртуальное окружение
+venv/
+.venv/
+
+# Байт-код Python
+__pycache__/
+*.pyc
+
+# Результаты парсинга
+data/*.csv
+
+# IDE
+.idea/
+.vscode/
